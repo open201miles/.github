@@ -97,7 +97,7 @@ composition (`--system-manifest`).
 | [201miles-agent-bridge](https://github.com/open201miles/201miles-agent-bridge) | Connects AI assistants from different providers. |
 | [201miles-bundles](https://github.com/open201miles/201miles-bundles) | Blueprints: which building blocks together fulfil a task. |
 | [201miles-chat](https://github.com/open201miles/201miles-chat) | Chats with different AI models. |
-| [201miles-delegation-authority](https://github.com/open201miles/201miles-delegation-authority) | Governs who is allowed to pass tasks on. |
+| [201miles-delegation-authority](https://github.com/open201miles/201miles-delegation-authority) | Governs who is allowed to pass tasks on (experimental). |
 | [201miles-homecontrol](https://github.com/open201miles/201miles-homecontrol) | Controls a FritzBox. Home Assistant, Matter and MQTT are only prepared so far. |
 | [201miles-operator-console](https://github.com/open201miles/201miles-operator-console) | Control panel for the 201miles system. |
 | [201miles-plugins](https://github.com/open201miles/201miles-plugins) | Extensions for Claude Code. |
@@ -114,7 +114,7 @@ composition (`--system-manifest`).
 | [201miles-voice-io](https://github.com/open201miles/201miles-voice-io) | Voice input, voice output and wake word. |
 | [accounts-core](https://github.com/open201miles/accounts-core) | Calculation core for bank accounts and balances. |
 | [agent-launcher](https://github.com/open201miles/agent-launcher) | Starts and controls AI assistants from different providers. |
-| [agent-ops-stack](https://github.com/open201miles/agent-ops-stack) | Brings together seven operational building blocks for AI assistants. |
+| [agent-ops-stack](https://github.com/open201miles/agent-ops-stack) | Fetches a set of operational building blocks for AI assistants. |
 | [agents-heart](https://github.com/open201miles/agents-heart) | Roles and task allocation for AI assistants. |
 | [ai-media-editor](https://github.com/open201miles/ai-media-editor) | Edits videos and podcasts based on the spoken text. |
 | [anonymizer](https://github.com/open201miles/anonymizer) | Replaces names and personal details in documents with placeholders. |
@@ -129,7 +129,7 @@ composition (`--system-manifest`).
 | [codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | Helps AI assistants edit Python code. |
 | [coma](https://github.com/open201miles/coma) | Starts AI assistants and logs their runs. |
 | [compare-race](https://github.com/open201miles/compare-race) | Puts the same question to several AI models and compares the answers. |
-| [condition-gates](https://github.com/open201miles/condition-gates) | Checks conditions before a step runs. |
+| [condition-gates](https://github.com/open201miles/condition-gates) | Blocks a step until there is proof that its condition is met. |
 | [connectors](https://github.com/open201miles/connectors) | Connects AI assistants with Telegram, WhatsApp and other services. |
 | [controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | Control centre for the tools of AI assistants. |
 | [decision-clicker](https://github.com/open201miles/decision-clicker) | Make decisions step by step, record them and take them back. |
