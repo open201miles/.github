@@ -89,7 +89,7 @@ composition (`--system-manifest`).
 ## All public repositories
 
 <details>
-<summary>82 repositories, as of 2026-12-24</summary>
+<summary>82 repositories, as of 2026-12-28</summary>
 
 | Repository | What it does |
 |---|---|
@@ -98,16 +98,16 @@ composition (`--system-manifest`).
 | [201miles-bundles](https://github.com/open201miles/201miles-bundles) | Blueprints: which building blocks together fulfil a task. |
 | [201miles-chat](https://github.com/open201miles/201miles-chat) | Chats with different AI models. |
 | [201miles-delegation-authority](https://github.com/open201miles/201miles-delegation-authority) | Governs who is allowed to pass tasks on. |
-| [201miles-homecontrol](https://github.com/open201miles/201miles-homecontrol) | Controls home technology such as FritzBox and Home Assistant. |
+| [201miles-homecontrol](https://github.com/open201miles/201miles-homecontrol) | Controls a FritzBox. Home Assistant, Matter and MQTT are only prepared so far. |
 | [201miles-operator-console](https://github.com/open201miles/201miles-operator-console) | Control panel for the 201miles system. |
 | [201miles-plugins](https://github.com/open201miles/201miles-plugins) | Extensions for Claude Code. |
 | [201miles-resources](https://github.com/open201miles/201miles-resources) | Allocates RAM to AI models. |
-| [201miles-robotics](https://github.com/open201miles/201miles-robotics) | Safety framework for controlling robots. |
+| [201miles-robotics](https://github.com/open201miles/201miles-robotics) | Safety framework for controlling robots, so far in simulation only. |
 | [201miles-roshambo](https://github.com/open201miles/201miles-roshambo) | Makes sure that several AI assistants don't get in each other's way: each task goes to exactly one. |
 | [201miles-scheduler](https://github.com/open201miles/201miles-scheduler) | Runs tasks on a schedule. |
-| [201miles-sensation](https://github.com/open201miles/201miles-sensation) | Uses the camera and microphone if you allow it. |
+| [201miles-sensation](https://github.com/open201miles/201miles-sensation) | Permission rules for camera and microphone use. It does not record anything itself. |
 | [201miles-stack](https://github.com/open201miles/201miles-stack) | Your own AI server for home or business. |
-| [201miles-talk](https://github.com/open201miles/201miles-talk) | Voice conversations with an AI assistant. |
+| [201miles-talk](https://github.com/open201miles/201miles-talk) | Conversation logic for a voice assistant. No audio input or output yet. |
 | [201miles-tests](https://github.com/open201miles/201miles-tests) | Tests AI systems. |
 | [201miles-tray](https://github.com/open201miles/201miles-tray) | Notification area icon for the 201miles system. |
 | [201miles-universal-gui](https://github.com/open201miles/201miles-universal-gui) | Shared user interface for the 201miles system. |
@@ -142,19 +142,19 @@ composition (`--system-manifest`).
 | [grounding-seed](https://github.com/open201miles/grounding-seed) | Template for standalone building blocks. |
 | [homebase-mcp](https://github.com/open201miles/homebase-mcp) | Memory and administration for AI assistants. |
 | [hook-master](https://github.com/open201miles/hook-master) | Manages triggers for AI assistants. |
-| [lock-master](https://github.com/open201miles/lock-master) | Prevents two AI assistants from changing the same file. |
+| [lock-master](https://github.com/open201miles/lock-master) | Lets AI assistants signal which files they are working on. |
 | [marblerun](https://github.com/open201miles/marblerun) | Runs AI tasks one after another. |
 | [memoryhooker](https://github.com/open201miles/memoryhooker) | Reminds AI assistants of earlier knowledge at the right moment. |
 | [mile201](https://github.com/open201miles/mile201) | The main project of open201miles: organises AI assistants on your own computer. |
 | [n8n-manager-mcp](https://github.com/open201miles/n8n-manager-mcp) | Manages automated workflows in n8n through an AI assistant. |
-| [n8n-workflow-manager](https://github.com/open201miles/n8n-workflow-manager) | Manages and backs up automated workflows in n8n. |
+| [n8n-workflow-manager](https://github.com/open201miles/n8n-workflow-manager) | Manages automated workflows in n8n and keeps earlier versions. |
 | [open-compute](https://github.com/open201miles/open-compute) | Lets AI models operate a computer: read the screen, click, type. |
 | [open-compute-mcp](https://github.com/open201miles/open-compute-mcp) | Connects open-compute to AI programs. |
 | [open201miles.github.io](https://github.com/open201miles/open201miles.github.io) | Interactive map of all building blocks, with stack generator. |
 | [pasta-press](https://github.com/open201miles/pasta-press) | Revises and translates texts with AI on your own computer. |
 | [policy-registry](https://github.com/open201miles/policy-registry) | Directory for rules and decisions. |
 | [project-docs-template](https://github.com/open201miles/project-docs-template) | Template for project documents that people and AI understand. |
-| [prompt-evidence-collector](https://github.com/open201miles/prompt-evidence-collector) | Documents what an AI was asked and what it answered. |
+| [prompt-evidence-collector](https://github.com/open201miles/prompt-evidence-collector) | Stores prompts and workflow evidence locally and hands out only hash receipts. |
 | [prompt-listener](https://github.com/open201miles/prompt-listener) | Analyses conversations with AI. |
 | [rechtsabteilung](https://github.com/open201miles/rechtsabteilung) | Picks out legal provisions relevant to a question, with their source. Does not replace legal advice. |
 | [report-forge](https://github.com/open201miles/report-forge) | Builds reports from source documents into a Word template. |
@@ -200,6 +200,9 @@ Bundles, die der Zweck braucht. Der Kernbestand liegt seit dem 2026-12-06 hier i
 der ältere Kern folgt als `mile200`. Eigenständige Datei-, Dokument- und Entwicklerwerkzeuge liegen
 nebenan unter [13upto200](https://github.com/13upto200), kommerzielle Produkte privat unter
 [within12miles](https://github.com/within12miles).
+
+Die Liste aller 82 öffentlichen Projekte steht auf Englisch weiter oben unter
+[All public repositories](#all-public-repositories).
 
 ---
 
